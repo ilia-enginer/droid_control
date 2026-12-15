@@ -1066,7 +1066,7 @@ Page {
 
                 TextField {
                     id: get_install_serv_num
-                    placeholderText: "запрос уст. сервы № (0-19)"
+                    placeholderText: "запрос уст. сервы № (0-18)"
                     anchors.top: serv_home.bottom
                     color: "#7387d1"
                     validator: RegularExpressionValidator {regularExpression: /[0-9]+/}
@@ -1094,7 +1094,7 @@ Page {
 
                 TextField {
                     id: get_serv_angl
-                    placeholderText: "запрос угла сервы № (0-19)"
+                    placeholderText: "запрос угла сервы № (0-18)"
                     anchors.top: get_install_serv_num.bottom
                     color: "#7387d1"
                     validator: RegularExpressionValidator {regularExpression: /[0-9]+/}
@@ -1122,7 +1122,7 @@ Page {
 
                 TextField {
                     id: set_serv_angl
-                    placeholderText: "установить серву в угол (0-19, угол)"
+                    placeholderText: "установить серву в угол (0-18, угол)"
                     anchors.top: get_serv_angl.bottom
                     color: "#7387d1"
                     validator: RegularExpressionValidator {regularExpression: /[ 0-9]+/}
@@ -1151,7 +1151,7 @@ Page {
 
                 TextField {
                     id: set_serv_min_angl
-                    placeholderText: "запись мин уст. сервы (0-19, угол)"
+                    placeholderText: "запись мин уст. сервы (0-18, угол)"
                     anchors.top: set_serv_angl.bottom
                     color: "#7387d1"
                     validator: RegularExpressionValidator {regularExpression: /[ 0-9]+/}
