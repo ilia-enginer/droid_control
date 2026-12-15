@@ -1,5 +1,6 @@
 TEMPLATE = app
 TARGET = droid_stick
+APP_DISPLAY_NAME = Droid Stick
 
 CONFIG += qml_debug
 
@@ -10,7 +11,9 @@ ANDROID_TARGET_SDK_VERSION = 31
 DEFINES += QT_MESSAGELOGCONTEXT \
            INSERT_VERSION_NAME=\\\"$$ANDROID_VERSION_NAME\\\" \
            APP_VERSION_NAME=\\\"$$ANDROID_VERSION_NAME\\\" \
-           APP_TARGET_SDK=$$ANDROID_TARGET_SDK_VERSION
+           APP_TARGET_SDK=$$ANDROID_TARGET_SDK_VERSION     \
+           APP_TARGET_NAME=\\\"$$TARGET\\\" \
+           "APP_DISPLAY_NAME=\"\\\"$$APP_DISPLAY_NAME\\\"\""
 
 QT += quick charts qml quickcontrols2 bluetooth core positioning widgets core-private network gui concurrent serialport quick3d #androidextras
 

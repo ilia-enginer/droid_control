@@ -97,7 +97,7 @@
 // Печатает категорию, текст, файл и строку источника — это позволяет
 // найти, откуда именно пришло предупреждение.
 // ---------------------------------------------------------------------------
-[[maybe_unused]] static void myMessageHandler(QtMsgType type,
+void myMessageHandler(QtMsgType type,
                              const QMessageLogContext &ctx,
                              const QString &msg)
 {
@@ -136,7 +136,7 @@
 #ifndef VERSIONAPK
 #  define VERSIONAPK 0
 #endif
-[[maybe_unused]] static void writeVersionJson()
+static void writeVersionJson()
 {
     QJsonObject obj;
     obj["versionAPK"]  = static_cast<qint64>(VERSIONAPK);
@@ -178,7 +178,7 @@ int main(int argc, char *argv[])
 
     QSurfaceFormat::setDefaultFormat(fmt);
 
-    QApplication::setApplicationName(APP_NAME);
+    QApplication::setApplicationName(APP_DISPLAY_NAME);
     QApplication::setOrganizationName("Enginer");
     QApplication app(argc, argv);
 

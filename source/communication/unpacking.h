@@ -47,7 +47,7 @@ private:
     int gluingPackages();
     void auroraDelete();
 
-    quint8 max_rx_size = 254;
+    quint32 max_rx_size = 512+32;
     QByteArray dataRes;
     QByteArray Temp = 0;
     bool statys = false;
